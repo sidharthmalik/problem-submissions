@@ -1,0 +1,14 @@
+// Title: Reshape Data: Melt
+            // Difficulty: Unknown
+            // Language: Pandas
+            // Link: https://leetcode.com/problems/reshape-data:-melt/
+
+import pandas as pd
+
+def meltTable(report: pd.DataFrame) -> pd.DataFrame:
+    long_df = report.melt(
+        id_vars = ["product"],
+        var_name = "quarter",
+        value_name = "sales"
+    )
+    return long_df
